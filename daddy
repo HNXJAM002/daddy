@@ -1,0 +1,20 @@
+import HeroSection from "@/components/HeroSection";
+import StrategyGrid from "@/components/StrategyGrid";
+import DailyChecklist from "@/components/DailyChecklist";
+import PlatformTips from "@/components/PlatformTips";
+
+const Index = () => {
+  return (
+    <div className="min-h-screen bg-background">
+      <HeroSection />
+      <StrategyGrid />
+      <PlatformTips />
+      <DailyChecklist />
+      <footer className="py-10 text-center text-sm text-muted-foreground border-t border-border">
+        <p>Built for creators who grind, not spend. 🚀</p>
+      </footer>
+    </div>
+  );
+};
+
+export default Index;
